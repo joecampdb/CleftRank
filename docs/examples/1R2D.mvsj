@@ -1,0 +1,589 @@
+{
+  "kind": "multiple",
+  "metadata": {
+    "title": "CleftRank · Apo Bcl-xL (1R2D)",
+    "timestamp": "2026-12-22T19:43:20.300903+00:00",
+    "version": "1.8"
+  },
+  "snapshots": [
+    {
+      "root": {
+        "kind": "root",
+        "children": [
+          {
+            "kind": "canvas",
+            "params": {
+              "background_color": "#0A1523"
+            }
+          },
+          {
+            "kind": "download",
+            "params": {
+              "url": "https://raw.githubusercontent.com/joecampdb/CleftRank/411d710f7568ea58fcf5a3153592f1ed7a53c6a2/tests/data/1R2D.cif"
+            },
+            "children": [
+              {
+                "kind": "parse",
+                "params": {
+                  "format": "mmcif"
+                },
+                "children": [
+                  {
+                    "kind": "structure",
+                    "params": {
+                      "type": "model",
+                      "model_index": 0
+                    },
+                    "children": [
+                      {
+                        "kind": "component",
+                        "params": {
+                          "selector": "polymer"
+                        },
+                        "children": [
+                          {
+                            "kind": "representation",
+                            "params": {
+                              "type": "cartoon"
+                            },
+                            "children": [
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "color": "#A2B3C1"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "focus",
+                            "params": {
+                              "direction": [
+                                0.278885,
+                                0.775486,
+                                0.566431
+                              ],
+                              "up": [
+                                0.038741,
+                                0.580268,
+                                -0.813504
+                              ],
+                              "radius_factor": 1.1
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "component",
+                        "params": {
+                          "selector": [
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 1
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 4
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 5
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 8
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 82
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 83
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 85
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 86
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 175
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 179
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 183
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 186
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 187
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 188
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 189
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 192
+                            }
+                          ]
+                        },
+                        "children": [
+                          {
+                            "kind": "representation",
+                            "params": {
+                              "type": "ball_and_stick",
+                              "size_factor": 0.7
+                            },
+                            "children": [
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "color": "#FA9929"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "tooltip",
+                            "params": {
+                              "text": "CleftRank 1 · predicted pocket lining"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "title": "Rank 1 · Geometry refiner",
+        "description": "Chain A · 16 lining residues · source rank 3",
+        "description_format": "plaintext",
+        "key": "rank-1",
+        "linger_duration_ms": 6000
+      }
+    },
+    {
+      "root": {
+        "kind": "root",
+        "children": [
+          {
+            "kind": "canvas",
+            "params": {
+              "background_color": "#0A1523"
+            }
+          },
+          {
+            "kind": "download",
+            "params": {
+              "url": "https://raw.githubusercontent.com/joecampdb/CleftRank/411d710f7568ea58fcf5a3153592f1ed7a53c6a2/tests/data/1R2D.cif"
+            },
+            "children": [
+              {
+                "kind": "parse",
+                "params": {
+                  "format": "mmcif"
+                },
+                "children": [
+                  {
+                    "kind": "structure",
+                    "params": {
+                      "type": "model",
+                      "model_index": 0
+                    },
+                    "children": [
+                      {
+                        "kind": "component",
+                        "params": {
+                          "selector": "polymer"
+                        },
+                        "children": [
+                          {
+                            "kind": "representation",
+                            "params": {
+                              "type": "cartoon"
+                            },
+                            "children": [
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "color": "#A2B3C1"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "focus",
+                            "params": {
+                              "direction": [
+                                0.278885,
+                                0.775486,
+                                0.566431
+                              ],
+                              "up": [
+                                0.038741,
+                                0.580268,
+                                -0.813504
+                              ],
+                              "radius_factor": 1.1
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "component",
+                        "params": {
+                          "selector": [
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 97
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 100
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 101
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 103
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 105
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 107
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 108
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 111
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 129
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 130
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 132
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 136
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 138
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 139
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 142
+                            }
+                          ]
+                        },
+                        "children": [
+                          {
+                            "kind": "representation",
+                            "params": {
+                              "type": "ball_and_stick",
+                              "size_factor": 0.7
+                            },
+                            "children": [
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "color": "#33D1B5"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "tooltip",
+                            "params": {
+                              "text": "CleftRank 2 · predicted pocket lining"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "title": "Rank 2 · Geometry refiner",
+        "description": "Chain A · 15 lining residues · source rank 2",
+        "description_format": "plaintext",
+        "key": "rank-2",
+        "linger_duration_ms": 6000
+      }
+    },
+    {
+      "root": {
+        "kind": "root",
+        "children": [
+          {
+            "kind": "canvas",
+            "params": {
+              "background_color": "#0A1523"
+            }
+          },
+          {
+            "kind": "download",
+            "params": {
+              "url": "https://raw.githubusercontent.com/joecampdb/CleftRank/411d710f7568ea58fcf5a3153592f1ed7a53c6a2/tests/data/1R2D.cif"
+            },
+            "children": [
+              {
+                "kind": "parse",
+                "params": {
+                  "format": "mmcif"
+                },
+                "children": [
+                  {
+                    "kind": "structure",
+                    "params": {
+                      "type": "model",
+                      "model_index": 0
+                    },
+                    "children": [
+                      {
+                        "kind": "component",
+                        "params": {
+                          "selector": "polymer"
+                        },
+                        "children": [
+                          {
+                            "kind": "representation",
+                            "params": {
+                              "type": "cartoon"
+                            },
+                            "children": [
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "color": "#A2B3C1"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "focus",
+                            "params": {
+                              "direction": [
+                                0.278885,
+                                0.775486,
+                                0.566431
+                              ],
+                              "up": [
+                                0.038741,
+                                0.580268,
+                                -0.813504
+                              ],
+                              "radius_factor": 1.1
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "component",
+                        "params": {
+                          "selector": [
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 16
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 20
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 97
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 98
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 99
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 101
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 102
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 103
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 104
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 105
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 145
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 146
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 148
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 149
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 150
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 152
+                            },
+                            {
+                              "label_entity_id": "1",
+                              "auth_asym_id": "A",
+                              "auth_seq_id": 153
+                            }
+                          ]
+                        },
+                        "children": [
+                          {
+                            "kind": "representation",
+                            "params": {
+                              "type": "ball_and_stick",
+                              "size_factor": 0.7
+                            },
+                            "children": [
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "color": "#AD91F7"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "tooltip",
+                            "params": {
+                              "text": "CleftRank 3 · predicted pocket lining"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "title": "Rank 3 · Lacuna",
+        "description": "Chain A · 17 lining residues · source rank 1",
+        "description_format": "plaintext",
+        "key": "rank-3",
+        "linger_duration_ms": 6000
+      }
+    }
+  ]
+}
