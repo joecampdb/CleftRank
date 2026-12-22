@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cleftrank"
+version = "0.1.0"
+description = "Rank cryptic binding-pocket candidates on an apo protein structure."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+authors = [{name = "joecampdb"}]
+dependencies = [
+  "biotite==2.0.0",
+  "biopython==1.84",
+  "pocketeer==0.4.0",
+  "lacuna-pockets==1.5.0",
+  "numpy==2.2.6",
+  "scipy==1.13.1",
+  "scikit-learn==1.6.1",
+  "xgboost==2.0.3",
+  "joblib==1.4.2",
+  "threadpoolctl==3.5.0",
+]
+license-files = ["NOTICE.md", "third_party/Lacuna-LICENSE.txt"]
+
+[project.urls]
+Repository = "https://github.com/joecampdb/CleftRank"
+
+[project.scripts]
+cleftrank = "cleftrank.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cleftrank = ["models/*.joblib", "models/*.ubj"]

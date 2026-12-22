@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.cif -text
+*.joblib binary
+*.ubj binary
